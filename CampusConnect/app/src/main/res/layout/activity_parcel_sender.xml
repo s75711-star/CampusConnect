@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnParcel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send Parcelable Object" />
+
+    <Button
+        android:id="@+id/btnId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send ID Only" />
+
+    <Button
+        android:id="@+id/btnBench"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Benchmark" />
+
+    <Button
+        android:id="@+id/btnTooBig"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send Too Big Data" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="16dp"
+        android:textSize="16sp" />
+</LinearLayout>
